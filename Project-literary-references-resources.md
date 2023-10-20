@@ -1,5 +1,3 @@
-# BROAD SuperUROP
-
 # Papers-Stack
 
 
